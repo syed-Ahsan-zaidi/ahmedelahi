@@ -34,23 +34,8 @@ export default function Contact() {
             <p className="text-sm text-gray-500 mt-2 truncate">{SOCIAL_LINKS.email}</p>
           </a>
 
-          {/* GitHub */}
-          <a href={SOCIAL_LINKS.github} target="_blank" rel="noopener noreferrer" className="p-8 border border-slate-200 dark:border-slate-800 rounded-2xl hover:border-slate-900 dark:hover:border-white transition-all">
-            <div className="flex justify-center mb-4 text-slate-800 dark:text-slate-200">
-              <GithubIcon size={32} />
-            </div>
-            <h3 className="font-bold">GitHub</h3>
-            <p className="text-sm text-gray-500 mt-2">View Projects</p>
-          </a>
-
-          {/* LinkedIn */}
-          <a href={SOCIAL_LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="p-8 border border-slate-200 dark:border-slate-800 rounded-2xl hover:border-blue-700 transition-all">
-            <div className="flex justify-center mb-4 text-[#0077b5]">
-              <LinkedinIcon size={32} />
-            </div>
-            <h3 className="font-bold">LinkedIn</h3>
-            <p className="text-sm text-gray-500 mt-2">Connect</p>
-          </a>
+          
+           
         </div>
       </div>
     </section>

@@ -13,7 +13,7 @@ export default function Home() {
       <section className="relative pt-32 pb-20 md:pt-48 md:pb-32 px-6 overflow-hidden">
         <div className="max-w-7xl mx-auto text-center relative z-10">
           <h1 className="text-5xl md:text-8xl font-extrabold tracking-tight mb-6">
-            Hi, I'm <span className="text-blue-600 dark:text-blue-500">Ahsan</span>
+            Hi, I'm <span className="text-blue-600 dark:text-blue-500">: Ahmed Elahi</span>
           </h1>
           <p className="text-xl md:text-2xl text-slate-600 dark:text-slate-400 max-w-3xl mx-auto leading-relaxed mb-10">
             Full-Stack Developer & AI Enthusiast. Building high-performance web applications with 
@@ -44,7 +44,7 @@ export default function Home() {
 
       {/* 6. Footer */}
       <footer className="py-10 text-center border-t border-slate-100 dark:border-slate-900 text-slate-500 text-sm">
-        <p>© {new Date().getFullYear()} Ahsan. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} : Ahmed Elahi. All rights reserved. phone:+923464669395</p>
         <p className="mt-2 font-medium">Built with Next.js 16 & Tailwind CSS</p>
       </footer>
     </main>

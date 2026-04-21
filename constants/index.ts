@@ -59,8 +59,8 @@ export const NAV_LINKS = [
 ];
 
 export const SOCIAL_LINKS = {
-  github: "https://github.com/syed-Ahsan-zaidi",
-  linkedin: "https://www.linkedin.com/in/ahsan-zaidi-2a0b20262/",
-  email: "ahsanzaidi51272@gmail.com",
+
+  mobilenumber: +923464669395,
+  email: "ahmedelahi22@gmail.com",
   
 };
