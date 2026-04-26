@@ -9,14 +9,7 @@ export const PROJECTS = [
     link: "https://register-foam.vercel.app/",
     image: "/projects/cosmic.png"
   },
-  {
-    id: 2,
-    title: "Front-crud operation",
-    description: "inwhich website user easy to add and edit /delete name and email",
-    tech: ["Next.js", "Prisma", "PostgreSQL", "Neon.tech"],
-    link: "https://forndcrud.vercel.app/",
-    image: "/projects/inventory.png"
-  },
+ 
   {
     id: 3,
     title: "WatchTower Monitoring",
